@@ -13,8 +13,6 @@ android.accept_sdk_license = True
 android.api = 34
 android.minapi = 21
 android.sdk_path = /usr/local/lib/android/sdk
-android.ndk_path = /usr/local/lib/android/sdk/ndk/27.2.12479018
-android.skip_update = True
 
 [buildozer]
 log_level = 2
