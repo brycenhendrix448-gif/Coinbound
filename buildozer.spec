@@ -10,9 +10,10 @@ orientation = landscape
 fullscreen = 1
 android.permissions = INTERNET
 android.accept_sdk_license = True
-android.api = 34
+android.api = 33
 android.minapi = 21
-android.sdk_path = /usr/local/lib/android/sdk
+android.ndk = 25b
+android.archs = arm64-v8a
 
 [buildozer]
 log_level = 2
